@@ -1,0 +1,12 @@
+# Virtual environment
+.venv311/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Hasil deteksi
+output/
+
+# Gambar input
+input_images/
