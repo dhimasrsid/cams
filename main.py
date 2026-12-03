@@ -2,7 +2,7 @@ import os, shutil
 from ultralytics import YOLO
 import cv2
 
-MODEL_PATH = "yolov8n.pt"
+MODEL_PATH = "yolo11n.pt"
 INPUT_FOLDER = "input_images"
 OUTPUT_FOLDER = "output"
 
