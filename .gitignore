@@ -5,11 +5,7 @@
 __pycache__/
 *.pyc
 
-# Hasil deteksi
-output/
-
-# Gambar input
-input_images/
+# Folder input_images dan output ikut disimpan ke Git bersama gambar-gambarnya.
 
 # Input/output Banana lokal dan hasil inferensi/training
 /input_banana/*
