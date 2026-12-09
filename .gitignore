@@ -14,5 +14,6 @@ __pycache__/
 !/output_banana/.gitkeep
 /banana_dataset/
 /runs/
-/output_videos/
+/output_videos/*
+!/output_videos/.gitkeep
 /yolo11n-cls.pt
