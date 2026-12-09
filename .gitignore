@@ -10,3 +10,13 @@ output/
 
 # Gambar input
 input_images/
+
+# Input/output Banana lokal dan hasil inferensi/training
+/input_banana/*
+!/input_banana/.gitkeep
+/output_banana/*
+!/output_banana/.gitkeep
+/banana_dataset/
+/runs/
+/output_videos/
+/yolo11n-cls.pt
